@@ -10,6 +10,7 @@ Many cosmetics available in the market are monopolized by big multinational comp
 
 Nowadays the world of herbal beauty products is very much virtual due to media like internet, social media. It is difficult to guess which product is authentic or who is trying to sell duplicate. But one of the leading names is Belsa Herbals Purebiotic Nature, a product which has gained a place not only in the homes but also in the minds of the consumers in just 3 years without any compromise on quality while giving preference to naturalness without relying on any chemicals. Belsa Herbalsproducts are today making their presence strong in 1500 retail[ stores across the country](https://www.belsaherbal.com/product/made-with-100-organic-ingredients-paraben-free/). Belsa herbal products are gaining popularity among consumers at pan India level as well.
 
+**![Belsa Herbals ](https://www.belsaherbal.com/)**
 **Prachi Ghatole-**
 
  is the name of the new age woman who is in charge of this product. Prachi has launched Belsa Herbals Purebiotic Nature Pvt. Ltd.‘s cosmetics have maintained this status by securing a place among over 1500 professional establishments in the country. More than 11 products of Ghatole’s Belsa Company, which manufactures completely natural cosmetics without even a trace of chemicals, are available today at affordable prices for the common woman 
